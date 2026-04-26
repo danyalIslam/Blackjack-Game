@@ -1,0 +1,49 @@
+body {
+background-image: url("table.jpg");
+background-repeat: no-repeat;
+background-size: cover;      
+background-position: center; 
+height: 100vh;               
+text-align: center;
+color: white;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-weight: bold;
+}
+
+h1 {
+    color: goldenrod;
+    font-size: 3rem;
+
+}
+
+#message-el {
+font-size: 1.5rem;
+font-style: italic;
+}
+
+#sum-el {
+font-size: 1.5rem;
+font-style: italic;
+}
+
+#cards-el {
+font-size: 1.5rem;
+font-style: italic;
+}
+
+
+button {
+    
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    font-weight: bold;
+    font-size: large;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+}
+
+button:hover{
+cursor: pointer;
+}
